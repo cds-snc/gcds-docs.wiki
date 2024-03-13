@@ -1,5 +1,6 @@
 ## Prerequisites
 1. Git is installed on your device.
+2. Folder to house your projects is created in your file system.
 <br/>
 
 ## Walkthrough
