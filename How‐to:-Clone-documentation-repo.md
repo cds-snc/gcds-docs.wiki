@@ -11,7 +11,8 @@
 <br/>
 
 **STEP 2: Clone repository**
-* Open Terminal
+* Open **Terminal**
 * Go to your project directory
+> E.g. Projects
 * Run `git clone [copied url]`
 
