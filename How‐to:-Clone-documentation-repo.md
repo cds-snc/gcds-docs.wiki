@@ -8,5 +8,6 @@
 * Go to [gcds-docs](https://github.com/cds-snc/gcds-docs)
 * Click **Code** green dropdown button
 * Copy the URL under the HTTPS tab
+<br/>
 
 **STEP 2: Open Terminal**
