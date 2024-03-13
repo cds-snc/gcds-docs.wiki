@@ -11,7 +11,7 @@
 <br/>
 
 **STEP 2: Clone repository**
-> * Open **Terminal**
-> * Go to your project directory
-> * Run `git clone [copied url]`
+* Open **Terminal**
+* Go to your project directory
+* Run `git clone [copied url]`
 
