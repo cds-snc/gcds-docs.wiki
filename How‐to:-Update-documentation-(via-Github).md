@@ -8,4 +8,4 @@
 * Go to [gcds-docs' Branches](https://github.com/cds-snc/gcds-docs/branches)
 * Click **New branch** button
 * Name your branch
-* Keep source as `main` (default)
+* Keep **Source** as `main` (default)
