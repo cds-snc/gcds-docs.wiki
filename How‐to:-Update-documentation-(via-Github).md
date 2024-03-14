@@ -1,8 +1,6 @@
-This walkthrough aims to help you update documentation on the Design System website.
 
 ## Prerequisites
-1. Git is installed on your device.
-2. Documentation repo is cloned to your device.
+1. You've been added as a contributor on the gcds-docs repo.
 
 ## Walkthrough
 **Step 1:**
