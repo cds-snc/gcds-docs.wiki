@@ -14,9 +14,9 @@
 <br/>
 
 **STEP 2: Go to created branch**
+> Under **Your branches**
 * Click the branch you created
-> Hint: Under **Your branches**
 <br/>
 
-**STEP 3: Find the component you want to update**
+**STEP 3: Find the doc you want to update**
 * For English component documentation<br> go to **src** -> **en** -> **components**
