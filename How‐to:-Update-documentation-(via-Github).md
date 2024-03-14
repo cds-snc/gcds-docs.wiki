@@ -7,7 +7,7 @@
 **Step 1: Create a branch**
 * Go to [gcds-docs' Branches](https://github.com/cds-snc/gcds-docs/branches)
 * Click **New branch** button
-* Name your branch
+* Name the branch
 * Ensure **Source** is `main`
 <br/>
 
@@ -31,4 +31,7 @@
 **STEP 5: Commit changes**
 > When finished with your edit
 * Click **Commit changes...** button
+* Input a commit message
+* Ensure "Commit directly to the [branch]" is selected
+* Click **Commit changes** button
  
