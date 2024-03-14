@@ -16,7 +16,7 @@
 * Click the branch you created
 <br/>
 
-**STEP 3: Locate component you want to update**
+**STEP 3: Locate component to update**
 > For English documentation
 * Go to **src** ➔ **en** ➔ **components** ➔ **[component]**
 > For French documentation
