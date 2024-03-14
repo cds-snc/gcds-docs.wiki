@@ -7,5 +7,5 @@
 **Step 1: Create a branch**
 * Go to [gcds-docs' Branches](https://github.com/cds-snc/gcds-docs/branches)
 * Click **New branch** button
-* Input **New branch name**
+* Input a branch name under **New branch name**
 * Keep source as `main` (default)
