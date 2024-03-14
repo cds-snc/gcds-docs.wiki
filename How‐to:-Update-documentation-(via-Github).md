@@ -38,4 +38,12 @@
 
 **STEP 6: Make additional changes**
 > Repeat STEP 4 and STEP 5
+<br>
+
+**STEP 7: Submit changes for review**
+* Click **Pull requests** navigation tab
+* Click **Compare & pull request** button
+* Provide a description of changes
+* Under **Reviewers**, **Request** a review from a dev (Ethan, Melanie, Daine)
+* Click **Create pull request** button
  
