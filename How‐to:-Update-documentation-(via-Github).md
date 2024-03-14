@@ -10,4 +10,4 @@
 * Name your branch
 * Keep **Source** as `main` (default)
 
-> _Example branch name: update/[issue number]/[component name]_
+> _Example branch name: update/679/button_
