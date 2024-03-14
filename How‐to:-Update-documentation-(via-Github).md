@@ -9,8 +9,6 @@
 * Click **New branch** button
 * Name your branch
 * Ensure **Source** is `main`
-
-> _Example branch name: update/679/button_
 <br/>
 
 **STEP 2: Go to created branch**
