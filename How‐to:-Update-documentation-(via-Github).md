@@ -26,6 +26,7 @@
 **STEP 4: Make an edit**
 * Open the doc section you want to update (.md file)
 * Click button with pencil icon to edit
+<br>
 
 **STEP 5: Commit changes**
 > When finished with your edit
@@ -33,4 +34,7 @@
 * Input a commit message
 * Ensure **Commit directly to the [branch]** is selected
 * Click **Commit changes** button
+
+**STEP 6: Make additional edits**
+> Repeat STEP 4 and STEP 5
  
