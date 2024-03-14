@@ -6,7 +6,7 @@
 ## Walkthrough
 **STEP 1: Copy web URL**
 * Go to [gcds-docs](https://github.com/cds-snc/gcds-docs)<br/>
-* Click **Code** green dropdown button
+* Click **Code** dropdown button
 * Copy the URL under the HTTPS tab
 <br/>
 
