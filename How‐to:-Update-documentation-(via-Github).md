@@ -45,5 +45,6 @@
 * Click **Compare & pull request** button
 * Provide a description of changes
 * Under **Reviewers**, **Request** a review from a dev (Ethan, Melanie, Daine)
-* Click **Create pull request** button
+* Review your changes with the **Split** view
+* Finally, click **Create pull request** button
  
