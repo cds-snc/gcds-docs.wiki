@@ -1,4 +1,4 @@
-**On this page**<br>
+**Contents**<br>
 [Prerequisites](https://github.com/cds-snc/gcds-docs/wiki/How%E2%80%90to:-Update-documentation-(via-Github)#prerequisites)<br>
 [Walkthrough](https://github.com/cds-snc/gcds-docs/wiki/How%E2%80%90to:-Update-documentation-(via-Github)#walkthrough)
 <br/><br/>
