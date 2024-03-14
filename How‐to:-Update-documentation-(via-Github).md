@@ -18,6 +18,6 @@
 
 **STEP 3: Find the doc you want to update**
 > For English documentation
-* Go to **src** -> **en** -> **components**
+* Go to **src** -> **en** -> **components** --> [component]
 > For French documentation
-* Go to **src** -> **fr** -> **composants**
+* Go to **src** ➜ **fr** -> **composants** --> [component]
