@@ -1,6 +1,7 @@
 **On this page**<br>
 [Prerequisites](https://github.com/cds-snc/gcds-docs/wiki/How%E2%80%90to:-Update-documentation-(via-Github)#prerequisites)<br>
-[Walkthrough](https://github.com/cds-snc/gcds-docs/wiki/How%E2%80%90to:-Update-documentation-(via-Github)#walkthrough)<br>
+[Walkthrough](https://github.com/cds-snc/gcds-docs/wiki/How%E2%80%90to:-Update-documentation-(via-Github)#walkthrough)
+<br/>
 
 ## Prerequisites
 1. You've been added as a contributor on the [gcds-docs repo](https://github.com/cds-snc/gcds-docs).
