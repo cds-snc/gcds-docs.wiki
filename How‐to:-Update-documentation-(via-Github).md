@@ -21,8 +21,14 @@
 * Go to **src** ➔ **en** ➔ **components**
 > For French documentation
 * Go to **src** ➔ **fr** ➔ **composants**
+<br>
 
 **STEP 4: Make an edit**
 * Click the component you want to update docs for
 * Open the doc section you want to update (.md file)
+* Click button with pencil icon to edit
+
+**STEP 5: Commit changes**
+> When finished with your edit
+* Click **Commit changes...** button
  
