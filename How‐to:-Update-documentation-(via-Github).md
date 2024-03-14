@@ -36,7 +36,7 @@
 * Click **Commit changes** button
 <br>
 
-**STEP 6: Make additional changes**
+**STEP 6: Make additional changes (as needed)**
 > Repeat STEP 4 and STEP 5
 <br>
 
