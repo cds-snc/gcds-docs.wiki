@@ -29,7 +29,7 @@
 <br>
 
 **STEP 5: Commit changes**
-> When finished with your edit
+> When finished editting
 * Click **Commit changes...** button
 * Input a commit message
 * Ensure **Commit directly to the [branch]** is selected
