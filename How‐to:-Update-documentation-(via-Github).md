@@ -23,7 +23,7 @@
 * Go to **src** ➔ **fr** ➔ **composants** ➔ **[composant]**
 <br>
 
-**STEP 4: Make an edit**
+**STEP 4: Make a change**
 * Open the doc section you want to update (.md file)
 * Click button with pencil icon to edit
 <br>
@@ -34,7 +34,8 @@
 * Input a commit message
 * Ensure **Commit directly to the [branch]** is selected
 * Click **Commit changes** button
+<br>
 
-**STEP 6: Make additional edits**
+**STEP 6: Make additional changes**
 > Repeat STEP 4 and STEP 5
  
