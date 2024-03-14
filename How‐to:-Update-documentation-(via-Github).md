@@ -18,13 +18,12 @@
 
 **STEP 3: Locate component you want to update**
 > For English documentation
-* Go to **src** ➔ **en** ➔ **components**
+* Go to **src** ➔ **en** ➔ **components** ➔ **[component]**
 > For French documentation
-* Go to **src** ➔ **fr** ➔ **composants**
+* Go to **src** ➔ **fr** ➔ **composants** ➔ **[composant]**
 <br>
 
 **STEP 4: Make an edit**
-* Click the component you want to update docs for
 * Open the doc section you want to update (.md file)
 * Click button with pencil icon to edit
 
@@ -32,6 +31,6 @@
 > When finished with your edit
 * Click **Commit changes...** button
 * Input a commit message
-* Ensure "Commit directly to the [branch]" is selected
+* Ensure **Commit directly to the [branch]** is selected
 * Click **Commit changes** button
  
