@@ -19,3 +19,5 @@
 **STEP 3: Find the doc you want to update**
 > For English documentation
 * Go to **src** -> **en** -> **components**
+> For French documentation
+* Go to **src** -> **fr** -> **composants**
