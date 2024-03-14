@@ -4,7 +4,7 @@
 <br/>
 
 ## Walkthrough
-**Step 1: Create a branch**
+**STEP 1: Create a branch**
 * Go to [gcds-docs' Branches](https://github.com/cds-snc/gcds-docs/branches)
 * Click **New branch** button
 * Name the branch
