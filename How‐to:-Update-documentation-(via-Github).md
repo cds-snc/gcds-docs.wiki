@@ -19,4 +19,4 @@
 <br/>
 
 **STEP 3: Find the component you want to update**
-* For English component documentation<br> go to **src**->**en**->**components**
+* For English component documentation<br> go to **src** -> **en** -> **components**
