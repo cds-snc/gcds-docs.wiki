@@ -16,8 +16,13 @@
 * Click the branch you created
 <br/>
 
-**STEP 3: Find the doc you want to update**
+**STEP 3: Locate component you want to update**
 > For English documentation
-* Go to **src** ➔ **en** ➔ **components** --> [component]
+* Go to **src** ➔ **en** ➔ **components**
 > For French documentation
-* Go to **src** ➔ **fr** ➔ **composants** --> [component]
+* Go to **src** ➔ **fr** ➔ **composants**
+
+**STEP 4: Make an edit**
+* Click the component you want to update docs for
+* Open the doc section you want to update (.md file)
+ 
