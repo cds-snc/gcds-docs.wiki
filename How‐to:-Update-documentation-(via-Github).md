@@ -17,4 +17,5 @@
 <br/>
 
 **STEP 3: Find the doc you want to update**
-* For English component documentation<br> go to **src** -> **en** -> **components**
+> For English documentation
+* Go to **src** -> **en** -> **components**
