@@ -9,3 +9,5 @@
 * Click **New branch** button
 * Name your branch
 * Keep **Source** as `main` (default)
+
+> _Example branch name: update/[issue number]/[component name]_
